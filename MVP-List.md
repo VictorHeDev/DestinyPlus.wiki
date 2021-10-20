@@ -6,13 +6,18 @@ DestinyPlus (Destiny+) is a streaming service that will allow users to consume m
 Users will be able to sign in, sign up or sign out.
 Users can use a demo login to access features for logged in users.
 
-3. Title Listings (11/1/21, 2 days)
+3. Title Listings/Genres (11/1/21, 2 days)
 Users will be able to browse through media categories.
 Users can click on titles to reveal their respective pages.
 
-4. Shopping Cart (11/3/21, 2 days)
+4. Display Videos (11/3/21, 1 day)
+Users will be able to click on a title and it will start playing the title/trailer in full screen mode.
+Users will have the option to play, pause, and exit, as well as scroll through the timeline of the video.
+
+4. MyList (CRUD) (11/3/21, 1 day)
 Users can add titles to their "my List" and have CRUD functionalities.
 Users will also have a "recommended" section for titles that they have favorited in the past or are based on their my List.
+
 
 5. General Frontend/CSS (11/5/21, 1 day)
 Clean up UX/UI design.
