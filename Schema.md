@@ -32,7 +32,7 @@
 | `genre`      | string    | not null, indexed     |
 | `created_at` | datetime  | not null              |
 
-## `video_genres
+## `video_genres`
 | column name  | data type | details               |
 |--------------|-----------|-----------------------|
 | `id`         | integer   | not null, primary key |
