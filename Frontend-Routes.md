@@ -14,8 +14,16 @@ If not logged in:
   - /login
     -LoginForm
 
+If logged in:
+- / (exact)
+  - Redirects to /home
+- /home
+  - MediaIndex
+  - Video Genres/Categories
+    - Videos
 
 
 Modals:
 - Signup
+- Login
 - ProfileDetails
