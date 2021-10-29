@@ -67,7 +67,7 @@
 + index on `video_id`
 + index on `genre_id`
 
-## `watchlists`
+## `watchlist_items`
 | column name  | data type | details                   |
 |--------------|-----------|---------------------------|
 | `id`         | integer   | not null, primary key     |
