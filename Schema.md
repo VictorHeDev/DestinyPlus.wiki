@@ -52,6 +52,8 @@
 | `created_at` | datetime  | not null              |
 | `updated_at` | datetime  | not null              |
 
++ index on genre_id
+
 
 ## `video_genres`
 | column name  | data type | details               |
