@@ -4,11 +4,12 @@
 
 # API Endpoints
 users
-+ POST /api/users
++ GET /api/user - gets profiles of the user when logged in
++ POST /api/users - sign up the user
 
 session
-+ POST /api/session - Login
-+ DELETE /api/session - Logout
++ POST /api/session - Login user
++ DELETE /api/session - Logout user
 
 videos
 + GET /api/browse - Homepage
