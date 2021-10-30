@@ -1,6 +1,6 @@
 # Organization for Frontend Components:
 - Root
-  - <App />
+  - "<App />"
     - <NavSideBar />
       - <NavLinks />
     - [ Main Component ]
