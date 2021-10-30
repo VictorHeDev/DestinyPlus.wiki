@@ -1,5 +1,5 @@
 # Organization for Frontend Components:
-- Root
+- `Root`
   - App
     - NavSideBar
       - NavLinks
