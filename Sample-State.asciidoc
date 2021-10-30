@@ -19,6 +19,7 @@
         email: stellathegreat@gmail.com
       }
     },
+
     videos: {
       1: {
         id: 1,
@@ -30,23 +31,28 @@
         runtime: "...",
         video_type: "movie"
       },
-    }
+    },
+
     genres: { 
       1: {
         id: 1,
         genre: "comedy",
       }
-    }
+    },
+
     ui: {
       loading: false,
       modal: "signup"
     },
+
     session: {
       currentUserId: 1
-    }
+    },
+
     errors: {
       login: ["Please enter a valid email."
       password: ["Your password must contain at least 6 characters."]
     }
-  }
+  },
+
 }
