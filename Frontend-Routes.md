@@ -1,44 +1,44 @@
 # Organization for Frontend Components:
 - `Root`
-  - `App`
-    - `NavSideBar`
-      - `NavLinks`
+  - `<App />`
+    - `<NavSideBar />`
+      - `<NavLinks />`
     - `[ Main Component ]`
-    - `Footer`
+    - `<Footer />`
 
 If not logged in:
 - `/(exact)`
-  `SplashNavBar`
+  `<SplashNavBar />`
     - `/login`
-      `SessionForm`
+      `<SessionForm />`
     - `/signup`
-      `SessionForm`
-  - `SplashContent`
-    - `BundleInfo`
+      `<SessionForm />`
+  - `<SplashContent />`
+    - `<BundleInfo />`
       - `<Affiliates />`
-    - FavoriteStories 
-    - WatchTheWayYouWant 
-    - Originals
-    - DevicesSupported 
-    - FAQ 
-  - Footer
+    - <FavoriteStories />
+    - <WatchTheWayYouWant />
+    - <Originals />
+    - <DevicesSupported />
+    - <FAQ />
+  - <Footer />
     - Redirect to Personal Website, LinkedIn, GitHub links
 
 If logged in:
-- NavBar
+- <NavBar />
   - /logout
   - /search
   - /watchlist
 - /home or /browse
-  - Carousel
+  - `<Carousel />`
   
-  - /videosIndex
-    - /watchlist ?
+  - /videosIndex ? / genreIndex
+    - `<WatchList />`
       - User -> Profile's watchlist
-    - Category
     - Video Genres/Categories
-      - /browse/videoId
-        - videoIndexItem
+      - `<GenreIndex />` or `<VideoTagIndex />`
+      - `<GenreIndexItem />` or `<VideoIndexItem />`
+        - /browse/:videoId
   - Footer
     - Redirect to personal links
 
