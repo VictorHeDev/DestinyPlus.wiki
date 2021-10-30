@@ -7,7 +7,7 @@
     - <Footer />
 
 If not logged in:
-- / (exact) 
+- /(exact) 
   - <SplashNavBar />
     - /login
       - <SessionForm />
