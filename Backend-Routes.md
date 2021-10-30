@@ -1,6 +1,6 @@
 # HTML
 
-+ GET / StaticPagesController#root - Initial Page
++ GET / StaticPagesController#root - Initial Splash Page
 
 # API Endpoints
 users
@@ -8,20 +8,19 @@ users
 + POST /api/users - sign up the user
 
 session
-+ POST /api/session - Login user
++ CREATE /api/sessionForm - Signup user
++ POST /api/sessionForm - Login user
 + DELETE /api/session - Logout user
 
 videos
-+ GET /api/browse - Homepage
-+ GET /api/browse/:id - Video Details Page
-+ GET /api/browse/:id/watch - Video Player
-
-genres - For search bar ...
-+ GET /api/genres
++ GET /api/browse - Video Homepage: has a carrousel and a collection of videos organized by genre
++ GET /api/browse/:videoId - Video Details Page
++ GET /api/browse/:videoId/watch - Video Player
 
 watchlists
-+ GET /api/watchlist/:user_id ... profile_id? - Personal list of videos
-+ POST /api/watchlist/:user_id - Adds video to user's watchlist 
++ GET /api/:profileId/watchlist/ - Personal list of videos
++ POST /api/:profileId/watchlist/ - Adds video to user profile's watchlist 
++ DELETE /api/:profileId/watchlist/ - Remove video from user profile's watchlist
 
 search
 + GET /api/search - searches the videos based on name (or genre)
