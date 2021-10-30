@@ -7,20 +7,24 @@
     - Footer
 
 If not logged in:
-- /
-  - SplashContent
-    - LoginHeader
-    - SignupPrompt
+- / (exact) 
   - /login
-    -LoginForm
+    - SessionForm
+  - /signup
+    - SessionForm
+  - SplashContent
+  - Footer
+    - Redirect to Personal Website, LinkedIn, GitHub links
 
 If logged in:
-- / (exact)
-  - Redirects to /home
-- /home
+- /home or /browse
+  - /search
   - MediaIndex
-  - Video Genres/Categories
-    - Videos
+    - /watchlist
+      - User -> Profile's watchlist
+    - Video Genres/Categories
+      - /browse/videoId
+        - Video
 
 
 Modals:
