@@ -1,4 +1,4 @@
-`
+```javascript
 {
   entities: {
     users: {
@@ -50,4 +50,3 @@
     }
   }
 }
-`
