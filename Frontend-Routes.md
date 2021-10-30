@@ -8,13 +8,13 @@
 
 If not logged in:
 - /(exact) 
-  - <SplashNavBar />
+  <SplashNavBar />
     - /login
-      - <SessionForm />
+      <SessionForm />
     - /signup
-      - <SessionForm />
+      <SessionForm />
   - SplashContent
-    - <BundleInfo />
+    <BundleInfo />
       - <Affiliates />
     - <FavoriteStories />
     - <WatchTheWayYouWant />
