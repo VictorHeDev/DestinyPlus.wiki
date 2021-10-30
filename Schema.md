@@ -31,7 +31,6 @@
 |-------------------|-----------|-----------------------|
 | `id`              | integer   | not null, primary key |
 | `title`           | string    | not null, indexed     |
-| `genre_id`        | integer   | not null, indexed     |
 | `description`     | text      | not null              |
 | `year`            | integer   | not null              |
 | `runtime`         | string    | not null              |
