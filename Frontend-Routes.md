@@ -1,21 +1,21 @@
 # Organization for Frontend Components:
 - `Root`
-  - App
-    - NavSideBar
-      - NavLinks
-    - [ Main Component ]
-    - Footer
+  - `App`
+    - `NavSideBar`
+      - `NavLinks`
+    - `[ Main Component ]`
+    - `Footer`
 
 If not logged in:
-- /(exact) 
-  SplashNavBar 
-    - /login
-      SessionForm 
-    - /signup
-      SessionForm 
-  - SplashContent
-    - BundleInfo 
-      - Affiliates
+- `/(exact)`
+  `SplashNavBar`
+    - `/login`
+      `SessionForm`
+    - `/signup`
+      `SessionForm`
+  - `SplashContent`
+    - `BundleInfo`
+      - `<Affiliates />`
     - FavoriteStories 
     - WatchTheWayYouWant 
     - Originals
