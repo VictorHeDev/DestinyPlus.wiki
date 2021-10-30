@@ -16,16 +16,16 @@ If not logged in:
   - `<SplashContent />`
     - `<BundleInfo />`
       - `<Affiliates />`
-    - <FavoriteStories />
-    - <WatchTheWayYouWant />
-    - <Originals />
-    - <DevicesSupported />
-    - <FAQ />
-  - <Footer />
+    - `<FavoriteStories />`
+    - `<WatchTheWayYouWant />`
+    - `<Originals />`
+    - `<DevicesSupported />`
+    - `<FAQ />`
+  - `<Footer />`
     - Redirect to Personal Website, LinkedIn, GitHub links
 
 If logged in:
-- <NavBar />
+- `<NavBar />`
   - /logout
   - /search
   - /watchlist
@@ -39,7 +39,7 @@ If logged in:
       - `<GenreIndex />` or `<VideoTagIndex />`
       - `<GenreIndexItem />` or `<VideoIndexItem />`
         - /browse/:videoId
-  - Footer
+  - `<Footer />`
     - Redirect to personal links
 
 Modals:
