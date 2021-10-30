@@ -34,7 +34,6 @@
 | `genre_id`        | integer   | not null, indexed     |
 | `description`     | text      | not null              |
 | `year`            | integer   | not null              |
-| `maturity_rating` | string    | not null              |
 | `runtime`         | string    | not null              |
 | `video_type`      | string    | not null              |
 | `created_at`      | datetime  | not null              |
