@@ -12,7 +12,7 @@
           nickname: "hank"
           watchlist: {
             id: 1,
-            videos
+            videos: [ 1, 2, 3, 4, 5 6 ] <- video_id
           }
       },
       genres: {
