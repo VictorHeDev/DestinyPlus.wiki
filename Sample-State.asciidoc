@@ -5,6 +5,7 @@
       1: {
         id: 1,
         email: victorhedev@gmail.com,
+        single_profile: "" <- this changes to the profileId, name, and watchlists
           },
       },
       profile: {
