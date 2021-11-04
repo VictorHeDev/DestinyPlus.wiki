@@ -21,6 +21,7 @@
 | `id`         | integer   | not null, primary key          |
 | `user_id`    | integer   | not null, indexed, foreign key |
 | `name`       | string    | not null                       |
+| `avatar`     | string    | not null                       |
 | `created_at` | datetime  | not null                       |
 | `updated_at` | datetime  | not null                       |
 
