@@ -50,7 +50,7 @@
           description: "A tale of a young girl's close encounter with the galaxy's most wanted extraterrestrial. Lilo is a lonely Hawaiian girl who adopts a small ugly "dog," whom she names Stitch. Stitch would be the perfect pet if he weren't in reality a genetic experiment who has escaped from an alien planet and crash-landed on Earth. Through her love, faith and unwavering belief in ohana, the Hawaiian concept of family, Lilo helps unlock Stitch's heart and gives him the ability to care for someone else."
           year: "2002",
           runtime: "...",
-          media_type: "movie"
+          mediatype: "movie"
         },
         2: {
           id: 2,
@@ -59,7 +59,7 @@
           year: "2008",
           maturity_rating: "E",
           runtime: "...",
-          media_type: "movie"
+          mediatype: "movie"
         },
         3: {
           id: 3,
@@ -68,7 +68,7 @@
           year: "2015",
           maturity_rating: "E",
           runtime: "...",
-          media_type: "movie"
+          mediatype: "movie"
         },
       },
     },
