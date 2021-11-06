@@ -1,10 +1,11 @@
 # Organization for Frontend Components:
 - `Root`
   - `<App />`
-    - `<NavSideBar />`
-      - `<NavLinks />`
-    - `[ Main Component ]`
-    - `<Footer />`
+    - '<Splash />'
+      - `<NavSideBar />`
+        - `<NavLinks />`
+      - `[ Main Component ]`
+      - `<Footer />`
 
 If not logged in:
 - `/(exact)`
@@ -25,22 +26,35 @@ If not logged in:
     - Redirect to Personal Website, LinkedIn, GitHub links
 
 If logged in:
+Main video index page:
 - `<NavBar />`
   - /logout
   - /search
   - /watchlist
-- /home or /browse
-  - `<Carousel />`
+
+- `<Browse />`
+- `/browse`
+  - `<FeaturesCarousel />`
   
-  - /videosIndex ? / genreIndex
-    - `<WatchList />`
-      - User -> Profile's watchlist
-    - Video Genres/Categories
-      - `<GenreIndex />` or `<VideoTagIndex />`
-      - `<GenreIndexItem />` or `<VideoIndexItem />`
-        - /browse/:videoId
+  - `<GenresIndex />`
+    - `<GenreItem />`
+      - `<VideosIndex />`
+        - `<Video />`
+          - /browse/:videoId
   - `<Footer />`
     - Redirect to personal links
+
+Video Show page:
+- `/browse/:videoId`
+- `<NavBar />`
+- `<VideoShow />`
+- `<Footer />`
+
+WatchList:
+- `/profiles/:profileId/watchlist`
+- `< NavBar />`
+- `<WatchList />`
+- `<Videos />`
 
 Modals:
 - Signup
