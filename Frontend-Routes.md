@@ -28,9 +28,9 @@
 ## If logged in:
 ### Main video index page:
 - `<NavBar />`
-  - /logout
-  - /search
-  - /watchlist
+  - `/logout`
+  - `/search`
+  - `/watchlist`
 
 - `<Browse />`
 - `/browse`
