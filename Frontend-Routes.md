@@ -1,13 +1,13 @@
 # Organization for Frontend Components:
 - `Root`
   - `<App />`
-    - '<Splash />'
+    - `<Splash />`
       - `<NavSideBar />`
         - `<NavLinks />`
       - `[ Main Component ]`
       - `<Footer />`
 
-If not logged in:
+## If not logged in:
 - `/(exact)`
   - `<SplashNavBar />`
     - `/login`
@@ -23,10 +23,10 @@ If not logged in:
     - `<DevicesSupported />`
     - `<FAQ />`
   - `<Footer />`
-    - Redirect to Personal Website, LinkedIn, GitHub links
+    - `Redirect to Personal Website, LinkedIn, GitHub links`
 
-If logged in:
-Main video index page:
+## If logged in:
+### Main video index page:
 - `<NavBar />`
   - /logout
   - /search
@@ -40,23 +40,23 @@ Main video index page:
     - `<GenreItem />`
       - `<VideosIndex />`
         - `<Video />`
-          - /browse/:videoId
+          - `/browse/:videoId`
   - `<Footer />`
-    - Redirect to personal links
+    - `Redirect to personal links`
 
-Video Show page:
+### Video Show page:
 - `/browse/:videoId`
 - `<NavBar />`
 - `<VideoShow />`
 - `<Footer />`
 
-WatchList:
+### WatchList:
 - `/profiles/:profileId/watchlist`
 - `< NavBar />`
 - `<WatchList />`
 - `<Videos />`
 
-Modals:
-- Signup
-- Login
-- ProfileDetails
+### Modals:
+- `Signup`
+- `Login`
+- `ProfileDetails`
