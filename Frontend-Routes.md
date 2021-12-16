@@ -4,8 +4,8 @@
     - `<Splash />`
       - `<NavBar />`
         - `<NavLinks />`
-      - `[ Main Component ]`
-      - `<Footer />`
+    - `[ Main Component ]`
+    - `<Footer />`
 
 ## If not logged in:
 - `/(exact)`
