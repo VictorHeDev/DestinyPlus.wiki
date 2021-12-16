@@ -11,3 +11,5 @@
 [MVP List](https://github.com/VictorHeDev/DestinyPlus/wiki/MVP-List)
 
 [Sample State](https://github.com/VictorHeDev/DestinyPlus/wiki/Sample-State)
+
+[Schema](https://github.com/VictorHeDev/DestinyPlus/wiki/Schema)
