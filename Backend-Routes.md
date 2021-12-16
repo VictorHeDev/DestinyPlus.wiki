@@ -4,31 +4,34 @@
 
 # API Endpoints
 users
-+ GET /api/user - gets profiles of the user when logged in
 + POST /api/users - sign up the user
-
-profiles
-+ GET /api/:profileId - gets profiles of the user when logged in
-+ PATCH /api/:profileId - edit nickname // bonus functionality for now
-+ PATCH /api/:profileId - for watchlist // look into this :dependent destroy watchlist
-+ POST /api/profile - create the profile 
-+ DELETE /api/profile - destroy profile
++ GET /api/user - gets the user when logged in
 
 session
 + CREATE /api/sessionForm - Signup user
 + POST /api/sessionForm - Login user
 + DELETE /api/session - Logout user
 
+profiles
++ GET /api/profiles - gets all the profiles of the user when logged in
++ POST /api/profile - create a new profile 
+
++ GET /api/profiles/:id - retrieves information for one specific profile 
++ PATCH /api/profiles/:profileId - edit nickname and avatar picture
++ PUT /api/profiles/:profileId - edit nickname and avatar picture
++ DELETE /api/profiles/:profileId - destroy profile
+
+genres
++ GET /api/genres - retrieves all of the possible genres
++ GET /api/genres/:id - retrieves one specific genre
+
 videos
-+ GET /api/videos - Video Homepage: has a carrousel and a collection of videos organized by genre
-+ GET /api/videos/:videoId - Video Details Page
++ GET /api/videos - Video Homepage: has a carrousel and a collection of videos organized by genre. Retrieves all videos 
++ GET /api/videos/:videoId - Video Details/Description Page
 + GET /api/videos/:videoId/watch - Video Player
 
 watchlists
-+ GET /api/watchlist/ - Personal list of videos
++ GET /api/watchlist/ - Entire personal list of videos
 + POST /api/watchlist/ - Adds video to user profile's watchlist 
-+ PATCH /api/watchlist/ - Change videos
-+ DELETE /api/watchlist/ - Remove video from user profile's watchlist
-
-search
-+ GET /api/search - searches the videos based on name (or genre)
++ GET /api/watchlist/:id - Shows one particular watchlist item
++ DELETE /api/watchlist/:id - Remove video/watchlist item from user profile's watchlist
