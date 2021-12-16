@@ -95,13 +95,6 @@
         },
       },
     },
-
-    ui: {
-      loading: false,
-      color: 3-4 color compliments -> create an array and 
-      theme: 
-      modal: "signup"
-    },
    
     session: {
       currentProfile: {
