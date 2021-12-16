@@ -67,7 +67,7 @@
 - `/search`
 - `< NavBar />`
 - `<Search />`
-- `<Videos />`
+- `<Footer />`
 
 ### WatchList:
 - `/watchlist`
