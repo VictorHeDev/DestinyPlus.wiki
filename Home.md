@@ -1,6 +1,6 @@
-Welcome to the DestinyPlus wiki!
+# Welcome to the DestinyPlus wiki!
 
-DestinyPlus (live link coming soon!)
+### [DestinyPlus Live Link](https://destinyplus.herokuapp.com/#/)
 
 [Backend Routes](https://github.com/VictorHeDev/DestinyPlus/wiki/Backend-Routes)
 
