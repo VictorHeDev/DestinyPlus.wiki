@@ -70,52 +70,52 @@
           thumbnailUrl: "/rails/active_storage/blobs/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBEQT09IiwiZXhwIjpudWxsLCJwdXIiOiJibG9iX2lkIn19--8771b0b76aeabd4d14f9e3766732292e885c3fce/avengers.jpeg"
         },
       },
-    },
-    
-    watchlists: {
-      1: {
-        id: 1,
-        profileId: 1,
-        videoId: 1
-      },
-      2: {
-        id: 2,
-        profileId: 1,
-        videoId: 2
-      },
-      3: {
-        id: 3,
-        profileId: 1,
-        videoId: 3
-      },
-      4: {
-        id: 4,
-        profileId: 1,
-        videoId: 4
-      },
-    },
-
-    ui: {
-      loading: false,
-      color: 3-4 color compliments -> create an array and 
-      theme: 
-      modal: "signup"
-    },
    
-    session: {
-      currentProfile: {
-        id: 3,
-        name: 'Jon!',
-        avatar: "https://github.com/VictorHeDev/DestinyPlus/blob/main/app/assets/images/avatars/profile_1.jpeg?raw=true"
-      }
-    },
-
-    errors: {
-      session: {
-        login: ["Please enter a valid email.",
-        password: ["Your password must contain at least 6 characters."]
+    
+      watchlists: {
+        1: {
+          id: 1,
+          profileId: 1,
+          videoId: 1
+        },
+        2: {
+          id: 2,
+          profileId: 1,
+          videoId: 2
+        },
+        3: {
+          id: 3,
+          profileId: 1,
+          videoId: 3
+        },
+        4: {
+          id: 4,
+          profileId: 1,
+          videoId: 4
+        },
       },
-      
-    }
+
+      ui: {
+        loading: false,
+        color: 3-4 color compliments -> create an array and 
+        theme: 
+        modal: "signup"
+      },
+   
+      session: {
+        currentProfile: {
+          id: 3,
+          name: 'Jon!',
+          avatar: "https://github.com/VictorHeDev/DestinyPlus/blob/main/app/assets/images/avatars/profile_1.jpeg?raw=true"
+        }
+      },
+
+      errors: {
+        session: {
+          login: ["Please enter a valid email.",
+          password: ["Your password must contain at least 6 characters."]
+        },     
+      },
+    },
   },
 }
