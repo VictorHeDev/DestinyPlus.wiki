@@ -116,6 +116,5 @@
           password: ["Your password must contain at least 6 characters."]
         },     
       },
-    },
-  },
+   
 }
