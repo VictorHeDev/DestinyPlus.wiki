@@ -2,7 +2,7 @@
 - `Root`
   - `<App />`
     - `<Splash />`
-      - `<NavSideBar />`
+      - `<NavBar />`
         - `<NavLinks />`
       - `[ Main Component ]`
       - `<Footer />`
@@ -26,11 +26,24 @@
     - `Redirect to Personal Website, LinkedIn, GitHub links`
 
 ## If logged in:
-### Main video index page:
+### Main Videos Index Page:
 - `<NavBar />`
-  - `/logout`
+  - `<NavBarLinks />`
+  - `/home`
   - `/search`
   - `/watchlist`
+  - `/movies`
+  - `/series`
+  - `<Account />`
+    - `/profiles`
+    - `/personal links`
+    - `/logout`
+  - `<Carousel />`
+  - `<Genres />`
+    -`<Genre />`
+      -`<Videos />`
+        -`<Video />`
+  - `<Footer />`
 
 - `<Browse />`
 - `/browse`
@@ -47,16 +60,29 @@
 ### Video Show page:
 - `/browse/:videoId`
 - `<NavBar />`
-- `<VideoShow />`
+- `<VideoDescription />`
 - `<Footer />`
 
-### WatchList:
-- `/profiles/:profileId/watchlist`
+### Search:
+- `/search`
 - `< NavBar />`
-- `<WatchList />`
+- `<Search />`
 - `<Videos />`
 
-### Modals:
-- `Signup`
-- `Login`
-- `ProfileDetails`
+### WatchList:
+- `/watchlist`
+- `< NavBar />`
+- `<WatchList />`
+- `<Footer />`
+
+### Movies:
+- `/movies`
+- `< NavBar />`
+- `<Movies />`
+- `<Footer />`
+
+### Series:
+- `/movies`
+- `< NavBar />`
+- `<Series />`
+- `<Footer />`
