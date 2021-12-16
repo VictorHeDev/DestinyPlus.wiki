@@ -94,27 +94,28 @@
           videoId: 4
         },
       },
+    },
 
-      ui: {
-        loading: false,
-        color: 3-4 color compliments -> create an array and 
-        theme: 
-        modal: "signup"
-      },
+    ui: {
+      loading: false,
+      color: 3-4 color compliments -> create an array and 
+      theme: 
+      modal: "signup"
+    },
    
-      session: {
-        currentProfile: {
-          id: 3,
-          name: 'Jon!',
-          avatar: "https://github.com/VictorHeDev/DestinyPlus/blob/main/app/assets/images/avatars/profile_1.jpeg?raw=true"
-        }
-      },
+    session: {
+      currentProfile: {
+        id: 3,
+        name: 'Jon!',
+        avatar: "https://github.com/VictorHeDev/DestinyPlus/blob/main/app/assets/images/avatars/profile_1.jpeg?raw=true"
+      }
+    },
 
-      errors: {
-        session: {
-          login: ["Please enter a valid email.",
-          password: ["Your password must contain at least 6 characters."]
-        },     
-      },
+    errors: {
+      session: {
+        login: ["Please enter a valid email.",
+        password: ["Your password must contain at least 6 characters."]
+      },     
+    },
    
 }
